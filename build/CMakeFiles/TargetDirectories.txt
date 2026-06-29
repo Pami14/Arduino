@@ -1,0 +1,3 @@
+/workspaces/ArdoinoProjectAVR/build/CMakeFiles/blink.elf.dir
+/workspaces/ArdoinoProjectAVR/build/CMakeFiles/edit_cache.dir
+/workspaces/ArdoinoProjectAVR/build/CMakeFiles/rebuild_cache.dir

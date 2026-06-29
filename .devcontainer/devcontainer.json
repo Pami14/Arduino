@@ -1,0 +1,6 @@
+{
+    "name": "Arduino AVR",
+    "build": {
+        "dockerfile": "Dockerfile"
+    }
+}
