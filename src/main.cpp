@@ -8,10 +8,10 @@ int main()
     while (1)
     {
         PORTB |= (1 << PB5);
-        _delay_ms(1000);
+        _delay_ms(100);
 
         PORTB &= ~(1 << PB5);
-        _delay_ms(1000);
+        _delay_ms(100);
     }
 
     return 0;
